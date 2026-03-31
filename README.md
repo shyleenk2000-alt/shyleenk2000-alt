@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi im Shyleen
+Hi lm Shyleen Kwaramba, a beginner data engineering exploring SQL, databases ,and data analytics. l enjoy working on practical projects and learning new ways to analyze and visualize data.
 
 
 ## 🌐 Socials:
